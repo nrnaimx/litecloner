@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LiteCloner</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="home_title">LiteCloner</string>
+    <string name="home_subtitle">Lightweight native app cloner</string>
+    <string name="create_clone">Create Clone</string>
+    <string name="empty_clones_title">No clones yet</string>
+    <string name="empty_clones_body">Pick an app to view supported cloning modes. Multi-clone (same app 2+ times) is planned for Virtual and Repackage modes; Work Profile allows 1 extra clone per app.</string>
+    <string name="clones_count_format">%1$d managed clones</string>
+    <string name="device_status_phase1">All 3 Modes active: Virtual (A), Repackage (B) &amp; Work Profile (C).</string>
+    <string name="action_launch">Launch</string>
+    <string name="action_delete">Delete</string>
+
+    <string name="apps_title">Select App</string>
+    <string name="apps_search_hint">Search installed apps…</string>
+    <string name="apps_empty_title">No eligible apps found</string>
+    <string name="apps_empty_body">Check package visibility settings or clear your search filter.</string>
+    <string name="apps_loading">Loading installed apps…</string>
+    <string name="apps_clone_count_format">%1$d cloned</string>
+
+    <string name="mode_sheet_title">Choose clone mode</string>
+    <string name="mode_sheet_subtitle">Each engine is currently a stub in Phase 1 and will report honestly.</string>
+    <string name="mode_virtual_title">Mode A — Virtual</string>
+    <string name="mode_repackage_title">Mode B — Repackage</string>
+    <string name="mode_workprofile_title">Mode C — Work Profile</string>
+    <string name="not_supported_yet">Not supported yet</string>
+
+    <string name="activity_title">Activity &amp; Diagnostics</string>
+    <string name="activity_empty">No clone activity recorded yet. All logs stay strictly local on this device.</string>
+    <string name="clear_logs">Clear</string>
+    <string name="diagnostics_device_format">Android %1$s (API %2$d) • Offline-only build (no INTERNET permission)</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System default</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_dynamic_color">Dynamic color (Android 12+)</string>
+    <string name="settings_privacy_title">Privacy</string>
+    <string name="settings_privacy_body">No internet permission, no analytics, no ads. Your installed-app list and clone records never leave this device.</string>
+    <string name="settings_about_title">About</string>
+    <string name="settings_about_body">LiteCloner v%1$s\nPersonal-use native app cloner. No root, no bypasses, honest platform limits.</string>
+    <string name="settings_oss_title">Open-source notices</string>
+    <string name="settings_oss_body">Built with AndroidX, Material Components, Kotlin Coroutines, and Room (Apache License 2.0).</string>
+</resources>

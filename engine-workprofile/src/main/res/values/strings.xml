@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="work_profile_admin_label">LiteCloner Work Profile</string>
+    <string name="work_profile_admin_description">Manages apps cloned into your LiteCloner Work Profile. Never touches personal app data.</string>
+    <string name="work_profile_name">LiteCloner Work</string>
+</resources>

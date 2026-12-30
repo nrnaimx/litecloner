@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark theme matching Clonova screenshots -->
+    <color name="md_primary">#5B50F0</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#C9C5F8</color>
+    <color name="md_on_primary_container">#1E1B4B</color>
+    <color name="md_accent_mint">#4AD4B0</color>
+    <color name="md_accent_mint_soft">#134036</color>
+    <color name="md_accent_mint_text">#6EE7C8</color>
+    <color name="md_surface">#101018</color>
+    <color name="md_surface_card">#1A1A26</color>
+    <color name="md_surface_variant">#232333</color>
+    <color name="md_nav_bg">#1D1D2A</color>
+    <color name="md_on_surface">#F3F3F8</color>
+    <color name="md_on_surface_variant">#9898B0</color>
+    <color name="md_outline">#2A2A3D</color>
+    <color name="md_outline_subtle">#363650</color>
+
+    <color name="badge_virtual">#8B83FF</color>
+    <color name="badge_virtual_bg">#24214A</color>
+    <color name="badge_repackage">#C084FC</color>
+    <color name="badge_repackage_bg">#2C1D42</color>
+    <color name="badge_workprofile">#4AD4B0</color>
+    <color name="badge_workprofile_bg">#12382F</color>
+
+    <color name="status_success">#4AD4B0</color>
+    <color name="status_success_bg">#12382F</color>
+    <color name="status_pending">#FBBF24</color>
+    <color name="status_pending_bg">#33270F</color>
+    <color name="status_error">#F87171</color>
+    <color name="status_error_bg">#3A1619</color>
+
+    <color name="hero_start">#4B43E6</color>
+    <color name="hero_end">#3D35C7</color>
+    <color name="hero_text">#FFFFFF</color>
+    <color name="hero_subtext">#DDD9FF</color>
+    <color name="pill_lavender">#CCC8FC</color>
+    <color name="pill_lavender_text">#1D194A</color>
+</resources>
